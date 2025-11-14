@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "363253933802",
+    "project_id": "vitaltouch-fsr-bba91",
+    "storage_bucket": "vitaltouch-fsr-bba91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363253933802:android:ebc321eb61bbcda5671993",
+        "android_client_info": {
+          "package_name": "com.example.vitaltouch_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArh60B9anBPho-p0UiN1JtCXtaNXAllas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
